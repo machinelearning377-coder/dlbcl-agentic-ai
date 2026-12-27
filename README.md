@@ -7,15 +7,15 @@ The implementation combines histopathology image modelling with nuclei segmentat
 ## Figures
 
 <p align="center">
-  <img src="figures/Figure_1.png" alt="Figure 1" width="95%">
+  <img src="figures/figure_01.png" alt="Figure 1" width="95%">
 </p>
 
 <p align="center">
-  <img src="figures/Figure_2.png" alt="Figure 2" width="95%">
+  <img src="figures/figure_02.png" alt="Figure 2" width="95%">
 </p>
 
 <p align="center">
-  <img src="figures/Figure_3.png" alt="Figure 3" width="95%">
+  <img src="figures/figure_03.png" alt="Figure 3" width="95%">
 </p>
 
 ## Project overview
